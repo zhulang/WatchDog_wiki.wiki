@@ -52,9 +52,9 @@ WatchDog
 ## 链接
 
   
-   使用视频连接：[https://v.youku.com/v_show/id_XNDIyMTU0MjA2OA==.html?spm=a2hzp.8253876.0.0&f=52199188][1] 
+   [使用视频连接][1] 
 
-   APP链接：敬请期待
+   [APP链接][2]
 
    SDK链接：敬请期待
 	
@@ -410,4 +410,5 @@ WatchDog
 
 <!-- 文件 -->
 [1]: https://v.youku.com/v_show/id_XNDIyMTU0MjA2OA==.html?spm=a2hzp.8253876.0.0&f=52199188
+[2]: https://github.com/zhulang/WatchDog_wiki/tree/master/WatchDogSDK.framework
 <!-- 指令 -->
